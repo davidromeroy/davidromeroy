@@ -112,7 +112,7 @@
   Website and installable web app for a computer repair shop in Machala, built at mimo, the small web studio I co-founded. [Visit](https://webs.mimodigital.workers.dev/servicio-tecnico)
 
 - :bar_chart: **Personal Finance Tracker — Raspberry Pi Zero 2W**  
-  iOS Shortcut → Google Sheet → Raspberry Pi with SQLite and an Express dashboard.
+  iOS Shortcut → Google Sheet → Raspberry Pi with SQLite and an Express dashboard. [Repo](https://github.com/davidromeroy/expense-tracker)
 
 
 <!-- ----------------------------------------------------------------------- -->

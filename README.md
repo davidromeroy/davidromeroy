@@ -97,7 +97,7 @@
   As sole developer, migrated two production apps from a legacy stack (Ionic v3, Cordova, Node.js 12) to Ionic 8 + Capacitor + Angular. Eliminated deprecated dependencies, improved performance and stability across Android and iOS.
 
 - :bar_chart: **Interactive Org Chart — Fullstack (Liris S.A)**  
-  Corporate hierarchy visualizer built with React JS + BALKAN OrgChartJS. Complex SQL Server Stored Procedures for real-time payroll data synchronization.
+  Corporate hierarchy visualizer built with React JS + BALKAN OrgChartJS. Complex SQL Server Stored Procedures for real-time payroll data synchronization. [Demo repo with fictional data](https://github.com/davidromeroy/Organigrama-demo)
 
 - :robot: **QUPA Swarm Robot & Trajectory Tracking — Undergraduate Thesis**  
   Redesigned the robot's mechanics (1150 g down to 610 g) and set up live tracking of ArUco markers with an Intel RealSense D435, Python, OpenCV, ROS and RViz. [Read the thesis](https://www.dspace.espol.edu.ec/handle/123456789/65654)
